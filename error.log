@@ -1,0 +1,5 @@
+Uncaught SyntaxError: missing ) after argument list
+192.168.10.2:5000:188:36
+injected firefox content.js:384:17
+GET
+http://192.168.10.2:5000/favicon.ico
